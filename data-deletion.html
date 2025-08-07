@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FinalProj — Data Deletion Instructions</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6;margin:0;background:#fafafa;color:#222}
+    .wrap{max-width:900px;margin:0 auto;padding:32px}
+    h1{line-height:1.2}
+    a{color:#0a66c2}
+    .card{background:#fff;border:1px solid #e6e6e6;border-radius:12px;padding:24px}
+    code{background:#f2f2f2;padding:0 .35rem;border-radius:4px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Data Deletion Instructions</h1>
+      <p><strong>Last updated:</strong> <span id="d"></span></p>
+
+      <p>You can request deletion of your account and associated personal data collected by the <strong>FinalProj</strong> app (e.g., profile info, Firestore records, files in Firebase Storage).</p>
+
+      <h2>How to Request Deletion</h2>
+      <ol>
+        <li>Email us at <a href="mailto:jesbin534@gmail.com">jesbin534@gmail.com</a> with the subject <code>Data Deletion Request</code>.</li>
+        <li>Include the following:
+          <ul>
+            <li>Your full name (optional but helpful)</li>
+            <li>The email address used to sign in</li>
+            <li>If you signed in with Facebook, your Facebook User ID; if Google, your Google account email</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2>What We Delete</h2>
+      <ul>
+        <li>Authentication account in Firebase Auth</li>
+        <li>Personal profile document(s) in Firestore</li>
+        <li>Uploaded media (videos) in Firebase Storage</li>
+        <li>Any logs or ancillary data tied to your account</li>
+      </ul>
+
+      <h2>Timeline</h2>
+      <p>We will acknowledge your request within 7 days and complete deletion within 30 days, unless retention is required by law.</p>
+
+      <h2>Appeals / Questions</h2>
+      <p>Contact: <a href="mailto:jesbin534@gmail.com">jesbin534@gmail.com</a></p>
+    </div>
+  </div>
+  <script>
+    document.getElementById('d').textContent=new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
